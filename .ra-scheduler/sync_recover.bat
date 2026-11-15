@@ -1,26 +1,27 @@
 @echo off
-REM auto-sync 가드 정지(STOP) 복구 — behind 상태일 때만 fast-forward 한다.
-REM 머지·리베이스·리셋을 하지 않는다. 로컬에 커밋/변경이 있으면 멈추고 사람을 부른다.
+rem RA KB auto-sync divergence recovery (ASCII only - cmd parses this file in the OEM codepage)
+rem Called by sync_auto.bat with stdout already redirected to sync_auto.log. Do not open other log files here.
+rem Behaviour: if HEAD is an ancestor of origin/main (behind only), fast-forward.
+rem Local uncommitted edits are allowed: git merge --ff-only refuses by itself if they overlap incoming changes.
+rem If local commits exist that origin/main lacks (true divergence), stop for manual check.
 setlocal
 cd /d "%~dp0.."
-set LOG=.ra-scheduler\sync_recover.log
-echo === RECOVER %DATE% %TIME% === >> %LOG%
-git fetch origin >> %LOG% 2>&1
-for /f %%i in ('git status --porcelain ^| find /c /v ""') do set DIRTY=%%i
-if not "%DIRTY%"=="0" (
-  echo STOP: 로컬 미커밋 변경 %DIRTY%건 - 사람 확인 필요 >> %LOG%
-  exit /b 2
-)
+echo === RECOVER %DATE% %TIME% ===
+git fetch origin 2>&1
 git merge-base --is-ancestor HEAD origin/main
-if errorlevel 1 (
-  echo STOP: 로컬이 behind 가 아님 - 분기 가능성, 사람 확인 필요 >> %LOG%
-  exit /b 3
-)
-git merge --ff-only origin/main >> %LOG% 2>&1
-if errorlevel 1 (
-  echo FF_FAIL >> %LOG%
-  exit /b 1
-)
-for /f "tokens=1,2" %%a in ('git rev-list --left-right --count HEAD...origin/main') do echo drift %%a %%b >> %LOG%
-echo RECOVER_OK >> %LOG%
+if errorlevel 1 goto diverged
+git merge --ff-only origin/main 2>&1
+if errorlevel 1 goto ff_fail
+git rev-list --left-right --count HEAD...origin/main 2>&1
+echo RECOVER_OK
 endlocal
+exit /b 0
+:diverged
+echo RECOVER_STOP: local commits not on origin/main - true divergence, manual check needed
+endlocal
+exit /b 3
+:ff_fail
+echo RECOVER_FF_FAIL: local uncommitted edits overlap incoming changes - manual check needed
+git status --short 2>&1
+endlocal
+exit /b 1
