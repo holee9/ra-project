@@ -1,0 +1,8 @@
+{
+ "title": "[governance] auto-sync GATE_FAIL 7일 연속 — Windows python 미탐지(WindowsApps 별칭)",
+ "body": "sync_auto.bat 11-16~11-22 7일 연속 GATE_FAIL — Windows `where python`이 WindowsApps 별칭 스텁을 탐지→\"Python was not found\" 종료코드≠0→verify_facts 미실행 상태로 커밋 차단. 차단분은 이슈큐 처리 산물(close_*.json 6건 삭제)·미추적 잡파일뿐이며 KB 손실 없음(origin/main=c8ba330, drift 0 0).\n\nsync_auto.log 11-16~11-22 매일: 'Python was not found; run without arguments to install from the Microsoft Store' → 'GATE_FAIL: verify_facts.py exit non-zero'.\n원인: sync_auto.bat 의 `where python` 이 %LOCALAPPDATA%\\Microsoft\\WindowsApps\\python.exe 별칭 스텁을 실재 python으로 판정.\n조치안(지시자 판단): ① Windows Python 설치 ② 탐지 조건을 실행 성공 기준으로 변경. 주간 #28은 PC device_bash 경로로 우회 푸시.",
+ "labels": [
+  "ra-maint",
+  "governance"
+ ]
+}

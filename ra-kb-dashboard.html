@@ -54,7 +54,7 @@
 
 <h1>RA KB 유지관리 대시보드 <span style="font-weight:400;color:#888;font-size:13px;">· Phase 5</span></h1>
 <div class="meta">
-  <span>마지막 갱신: 2026-10-12 (주간 모니터 #23 — <b>신규 규제변경 없음</b> · 7소스 전부 정상 7/7)</span>
+  <span>마지막 갱신: 2026-11-23 (주간 모니터 #28 — <b>중영향 1·저영향 1</b> · 7소스 정상 7/7 · <b style="color:#c0392b;">auto-sync GATE_FAIL 7일</b>)</span>
   <span class="sync-badge badge-info"><span class="sync-dot"></span>GitHub 원격 <b>c7a6530</b> 현행 · 푸시·이슈는 Windows 자동동기(RA-KB-GitSync-Daily 10:00) 경로 · sync_drift 1(STATE 미푸시, 10/12 10:00 반영 예정) · 무결성 <b>pass</b></span>
   <span class="sync-badge badge-info">주간 모니터링 + 분기 심층패치</span>
 </div>
@@ -65,7 +65,7 @@
   <div class="card">
     <div class="metric-label">주간 모니터링</div>
     <div class="metric-value v-blue">월 07:05</div>
-    <div class="metric-sub">최근 11/16(#27) · 다음 11/23</div>
+    <div class="metric-sub">최근 11/23(#28) · 다음 11/30</div>
   </div>
   <div class="card">
     <div class="metric-label">분기 심층패치</div>
@@ -74,8 +74,8 @@
   </div>
   <div class="card">
     <div class="metric-label">최근 주간 감지</div>
-    <div class="metric-value" style="color:#3B6D11;">고 0 · 중 0 · 저 2</div>
-    <div class="metric-sub">#27 신규 규제변경 없음 (저2: FR IHC재분류·IVD §564, 자사 비해당)</div>
+    <div class="metric-value" style="color:#ba7517;">고 0 · 중 1 · 저 1</div>
+    <div class="metric-sub">#28 중1: 복지부령 1212호 유통·판매질서 규칙(지출보고서) · 저1: FR 510(k) 이전 Q&A</div>
   </div>
   <div class="card">
     <div class="metric-label">KB 규모</div>
@@ -87,7 +87,7 @@
 <div class="grid2">
 
   <div class="card">
-    <div class="section-label">규제 마감 캘린더 (D-day, 기준 2026-11-16)</div>
+    <div class="section-label">규제 마감 캘린더 (D-day, 기준 2026-11-23)</div>
     <div class="bar-row">
       <span class="bar-name">EUDAMED 4모듈 의무화</span>
       <div class="bar-track"><div class="bar-fill" style="width:100%; background:#3B6D11;"></div></div>
@@ -95,8 +95,8 @@
     </div>
     <div class="bar-row">
       <span class="bar-name">EUDAMED legacy 기기 등록 (2026-11-28)</span>
-      <div class="bar-track"><div class="bar-fill" style="width:90%; background:#ba7517;"></div></div>
-      <span class="bar-stat">D-12</span>
+      <div class="bar-track"><div class="bar-fill" style="width:97%; background:#c0392b;"></div></div>
+      <span class="bar-stat">D-5</span>
     </div>
     <div class="bar-row">
       <span class="bar-name">MFDS 고시 2026-67 시행(이상사례 보고기한)</span>
@@ -124,24 +124,24 @@
       <span class="bar-stat">마감 경과</span>
     </div>
     <div class="bar-row">
-      <span class="bar-name">FDA PMA 전자제출 템플릿 초안 의견마감 (2026-11-17) <b>[임박]</b></span>
-      <div class="bar-track"><div class="bar-fill" style="width:99%; background:#c0392b;"></div></div>
-      <span class="bar-stat">D-1</span>
+      <span class="bar-name">FDA PMA 전자제출 템플릿 초안 의견마감 (2026-11-17)</span>
+      <div class="bar-track"><div class="bar-fill" style="width:100%; background:#888;"></div></div>
+      <span class="bar-stat">마감 경과</span>
     </div>
     <div class="bar-row">
       <span class="bar-name">FDA IDE 전자제출 템플릿 초안 의견마감 (2026-12-28)</span>
       <div class="bar-track"><div class="bar-fill" style="width:70%; background:#ba7517;"></div></div>
-      <span class="bar-stat">D-42</span>
+      <span class="bar-stat">D-35</span>
     </div>
     <div class="bar-row">
       <span class="bar-name">MDR 경과 Class III·IIb이식형 (2027-12-31)</span>
       <div class="bar-track"><div class="bar-fill" style="width:41%; background:#378ADD;"></div></div>
-      <span class="bar-stat">D-410</span>
+      <span class="bar-stat">D-403</span>
     </div>
     <div class="bar-row">
       <span class="bar-name">MDR 경과 그 외 등급 (2028-12-31)</span>
       <div class="bar-track"><div class="bar-fill" style="width:25%; background:#7F77DD;"></div></div>
-      <span class="bar-stat">D-776</span>
+      <span class="bar-stat">D-769</span>
     </div>
     <hr class="divider">
     <div class="section-label" style="margin-top:4px;">표준 개정 Watch</div>
@@ -155,7 +155,7 @@
   <div style="display:flex; flex-direction:column; gap:14px;">
 
     <div class="card" style="text-align:center;">
-      <div class="section-label" style="text-align:left;">모니터링 소스 가동률 (#27)</div>
+      <div class="section-label" style="text-align:left;">모니터링 소스 가동률 (#28)</div>
       <div style="position:relative; height:140px;">
         <canvas id="srcChart" role="img" aria-label="모니터링 소스 가동률 도넛. 6종 중 6종 정상.">소스 6/6 정상</canvas>
       </div>
@@ -166,12 +166,12 @@
 
     <div class="card">
       <div class="section-label">소스별 마지막 점검 (last_seen)</div>
-      <div class="policy-row"><span class="policy-key">Federal Register</span><span class="policy-val v-green">2026-11-15 · gte 11-07 10건, 기기 저영향 2건(Part 864·IVD) 자사 비해당 · 신규 0건</span></div>
-      <div class="policy-row"><span class="policy-key">openFDA recall/enforce</span><span class="policy-val v-green">2026-11-15 · 0건(404 무매치)</span></div>
-      <div class="policy-row"><span class="policy-key">law.go.kr 고시</span><span class="policy-val v-green">2026-11-15 · 최신 발령 2026-09-22(고시 2026-67, 기처리) · 신규 0건 · totalCnt 76(±0)</span></div>
-      <div class="policy-row"><span class="policy-key">law.go.kr 법령</span><span class="policy-val v-green">2026-11-15 · 최신 공포 2026-10-20(의료기기법 22105, 기처리) · 신규 0건 · totalCnt 11(±0)</span></div>
-      <div class="policy-row"><span class="policy-key">data.go.kr 추적관리</span><span class="policy-val v-green">2026-11-15 · 647건(±0)</span></div>
-      <div class="policy-row"><span class="policy-key">EUR-Lex (MDR/IVDR)</span><span class="policy-val v-green">2026-11-15 · SPARQL MDR 10·IVDR 4 · known 12건, 신규 CELEX 0</span></div>
+      <div class="policy-row"><span class="policy-key">Federal Register</span><span class="policy-val v-green">2026-11-22 · gte 11-14 11건, 기기 저영향 1건(FR 2026-23668 510(k) 이전 Q&A)</span></div>
+      <div class="policy-row"><span class="policy-key">openFDA recall/enforce</span><span class="policy-val v-green">2026-11-22 · 0건(404 무매치)</span></div>
+      <div class="policy-row"><span class="policy-key">law.go.kr 고시</span><span class="policy-val v-green">2026-11-22 · 최신 발령 2026-09-22(고시 2026-67, 기처리) · 신규 0건 · totalCnt 76(±0)</span></div>
+      <div class="policy-row"><span class="policy-key">law.go.kr 법령</span><span class="policy-val v-green">2026-11-22 · <b>신규 1건</b> 복지부령 1212호(공포·시행 2026-11-20, 중영향) · totalCnt 11(±0)</span></div>
+      <div class="policy-row"><span class="policy-key">data.go.kr 추적관리</span><span class="policy-val v-green">2026-11-22 · 647건(±0)</span></div>
+      <div class="policy-row"><span class="policy-key">EUR-Lex (MDR/IVDR)</span><span class="policy-val v-green">2026-11-22 · SPARQL MDR 10·IVDR 4 · known 12건, 신규 CELEX 0</span></div>
     </div>
 
   </div>
@@ -192,7 +192,7 @@
     <div class="section-label">후속 추적 (open follow-ups)</div>
     <div class="followup"><span class="fu-num" style="color:#a33;">🆕</span><span><b>[신규 #19] MFDS 고시 제2026-67호</b> 「이상사례 등 안전성 정보 관리에 관한 규정」 일부개정(발령·시행 09-22) — 제5조①3호 세분화, <b>제품문제 분기별 보고(분기종료 후 1개월) 신설</b>. KB §4-A 조건부 반영(사람확인 대기). GitHub 이슈 등록은 API 게이트로 이월</span></div>
     <div class="followup"><span class="fu-num" style="color:#888;">▣</span><span><b>[마감 경과] FDA DBT 시스템 Class III→II 재분류</b> — 의견마감 2026-10-09 경과. 의견 불제출 판정은 <b>사람확인 대기</b>. 최종명령 게재(발효=게재+30일) 추적. 이슈#116</span></div>
-    <div class="followup"><span class="fu-num" style="color:#c0392b;">‼</span><span><b>[임박 D-1] FDA PMA 전자제출 템플릿 의견마감 2026-11-17 · [임박 D-12] EUDAMED legacy 2026-11-28 · [지시자 조치] auto-sync STOP 지속</b></span></div>
+    <div class="followup"><span class="fu-num" style="color:#c0392b;">‼</span><span><b>[임박 D-5] EUDAMED legacy 2026-11-28 · [지시자 조치] auto-sync GATE_FAIL 7일(Windows python 미탐지) · [신규 #28 중] 복지부령 1212호 지출보고서 서식·공개시기(2027 FY 적용)</b></span></div>
     <div class="followup"><span class="fu-num" style="color:#888;">▣</span><span><b>[마감 경과] FDA 부속품 Class I 분류 제안목록</b>(FR 2026-16729) — 의견마감 <b>2026-10-16</b>. 분기#3에서 Part 892 0건·자사 비해당 확정, 최종목록의 892 추가 여부만 추적. 이슈#117</span></div>
     <div class="followup"><span class="fu-num" style="color:#1e7e34;">✔</span><span><b>분기#3 처리(10/1)</b> — ⑩#116 DBT Class III→II 제안(마감 10/9, P1 OEM 시 간접) · ⑪#117 FDARA 부속품 Class I(892 0건, 자사 비해당). KB 반영 완료, 이슈 close는 커밋경로 복구 후</span></div>
     <div class="followup"><span class="fu-num" style="color:#1e7e34;">✔</span><span><b>GitHub 쓰기 경로 해소(2026-10-06)</b> — Windows git 자동동기(<code>sync_auto.bat</code> + <code>sync_issues.bat</code> + 작업 스케줄러 Daily 10:00)로 대체. 이월 이슈 5건 전량 해소(#123·#124·#125 등록 / #116·#117 close). 클라우드 세션 자체의 403 제약은 그대로이며 SOP §4-0으로 위임. <b>잔여 조치</b>: <code>register_sync_task.bat</code> 를 관리자 권한으로 1회 재실행 — ONLOGON 작업 미생성 상태로, 미조치 시 PC 미로그온 구간의 10:00 회차가 당일 보전되지 않아 감지→원격반영 지연 최대 48시간</span></div>
@@ -205,11 +205,15 @@
     <div class="followup"><span class="fu-num">③</span><span><b>MFDS 기술문서심사기관 지정·운영 규정</b> (고시 제2026-53호, 2026-07-21) — 이슈#115(for-quarterly)</span></div>
     <div class="followup"><span class="fu-num">④</span><span><b>KGMP 적합성인정 제도개편</b> (2026-07-01 시행) — 이슈#114, 지정기관 목록·§48~48-4 전문반영은 분기패치</span></div>
     <div class="followup"><span class="fu-num">⑤</span><span><b>EUR-Lex MDR 개정</b> 32026R1359/1451 — 이슈#112, 분기패치 예정</span></div>
-    <div class="followup"><span class="fu-num">⑥</span><span>EUDAMED legacy 기기 등록 <b>2026-11-28</b> 마감 (<b>D-12</b>) · MDR 간소화 COM(2025)1023 입법추적 · IEC 62304 Ed.2 발행추적</span></div>
+    <div class="followup"><span class="fu-num">⑥</span><span>EUDAMED legacy 기기 등록 <b>2026-11-28</b> 마감 (<b>D-5</b>) · MDR 간소화 COM(2025)1023 입법추적 · IEC 62304 Ed.2 발행추적</span></div>
   </div>
 
   <div class="card">
     <div class="section-label">최근 실행 로그</div>
+    <div class="log-item">
+      <span class="log-issue">weekly #28</span> <span class="log-weekly">[모니터]</span> 2026-11-23<br>
+      주간 모니터 — <b>중영향 1·저영향 1</b>(11-15~11-22). 7소스 정상. 중① 복지부령 제1212호 의료기기 유통 및 판매질서 유지에 관한 규칙 일부개정(2026-11-20) — 지출보고서 서식·공개시기, 이슈 for-quarterly · 저① FR 2026-23668 510(k) 이전 Q&A 최종 가이던스 · CELEX 신규 0 · 고시 76/법령 11/추적관리 647 ±0. <b style="color:#c0392b;">[푸시 실패] auto-sync GATE_FAIL 11-16~11-22(Windows python 미탐지) → PC 경로 우회 푸시</b>.
+    </div>
     <div class="log-item">
       <span class="log-issue">weekly #27</span> <span class="log-weekly">[모니터]</span> 2026-11-16<br>
       주간 모니터 — <b>신규 규제변경 없음</b>(11-09~11-15). 7소스 정상. FR 10건 중 기기 저영향 2건(IHC 재분류 Part 864·IVD §564 가이던스) 자사 비해당 · CELEX 신규 0 · 고시 76/법령 11/추적관리 647 ±0. <b style="color:#c0392b;">[푸시 실패] auto-sync 11-09~11-15 STOP·sync_recover.bat 실행오류</b>.
