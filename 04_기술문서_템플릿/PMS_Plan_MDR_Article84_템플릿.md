@@ -26,7 +26,7 @@
 | **적용 트리거** | 전 등급 **전면 의무** | FDA가 specific order 발부 시만 의무 (Class II/III 일부) | 신개발 의료기기·신의료기술 적용 기기 (허가 조건 명시 시) |
 | **PMS Plan 제출** | 필수 (TD 내 Annex III §1.1) — NB 검토 대상 | 522 order 수령 후 **30일 이내** FDA 제출 | 시판후조사 계획서, 허가 전 또는 조건부 허가 시 제출 |
 | **핵심 내용 요건** | §1.1(a): 수집원·방법론, §1.1(b): 활용방법·분석 계획, PMCF 계획 포함 | Study design, enrollment 기준, endpoints, analysis plan, 연간 보고 | 조사 대상 수, 기간, 방법, 평가항목, 부작용 보고 절차 |
-| **보고 주기** | PSUR: 매년(Class III), 2년(Class IIa/IIb) / PMSR: 필요시(Class I) | 연간 보고 (522 study report) | 재심사 기간 종료 후 1회 (3~6년) |
+| **보고 주기** | PSUR: 매년(Class IIb·III), 2년(Class IIa) / PMSR: 필요시(Class I) | 연간 보고 (522 study report) | 재심사 기간 종료 후 1회 (3~6년) |
 | **미이행 페널티** | MDR Art.10(9): CE Mark 취소 가능, NB 감사 지적 | 위반 시 prohibited act (§301(q)(1)(C)) + 기기 misbranded | 의료기기법 §40: 허가 취소, 시정명령 |
 | **EUDAMED 연계** | Vigilance 모듈·PMS 모듈 통해 데이터 업로드 | MedWatch, MDR 803 보고 시스템 별도 | UMDNS/UDI 연계, 이상사례 보고시스템 |
 
@@ -35,7 +35,7 @@
 | 제품 | MDR 등급 (추정) | PMS Plan 의무 | 보고서 유형 | FDA 522 | MFDS 시판후조사 |
 |---|---|---|---|---|---|
 | **X-ray Detector** | Class IIa/IIb | **필수** | PSUR 2년 | 해당 없음 (비이식형) | 신개발 시 3~4년 조사 |
-| **Handheld X-ray Source** | Class IIb | **필수** | PSUR 2년 | 해당 없음 (비이식형) | 신개발 시 4~6년 조사 |
+| **Handheld X-ray Source** | Class IIb | **필수** | PSUR 매년 | 해당 없음 (비이식형) | 신개발 시 4~6년 조사 |
 | **촬영실 GUI SW (SaMD)** | Class IIa (MDR §22) | **필수** | PSUR 2년 | 해당 없음 | 소프트웨어 신개발 시 해당 |
 
 ---
