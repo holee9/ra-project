@@ -202,8 +202,8 @@ QMSR 시행(2026-02-02) 이후 FDA는 내부감사 보고서를 열람할 수 �
 | QMS 요건 | KGMP | QMSR | MDR | 맵핑 포인트 |
 |---|---|---|---|---|
 | SW 개발 수명주기 | 디지털의료제품법령 연계 | IEC 62304 Safety Class C | IEC 62304 Class C | SDP·SRS·SAD·SVP·SVR 전 문서 필수 |
-| SW 밸리데이션 | KGMP + 디지털의료제품법 | IEC 62304 §8.1 | IEC 62304 §8.1 | Regression Test 자동화, 변경 관리 SOP |
-| 사이버보안 | MFDS 사이버보안 가이드라인 2025 | FDA 524B PCCP | MDCG 2019-16 Rev.1 | Threat Model + SBOM + PCCP 통합 |
+| SW 밸리데이션 | KGMP + 디지털의료제품법 | IEC 62304 §5.5~5.7 (검증·통합·시스템 테스트) | IEC 62304 §5.5~5.7 (검증·통합·시스템 테스트) | Regression Test 자동화, 변경 관리 SOP |
+| 사이버보안 | MFDS 사이버보안 가이드라인 2025 | FDA §524B (cyber device) · PCCP (§515C, 2024-12-03 Final) | MDCG 2019-16 Rev.1 | Threat Model + SBOM + PCCP 통합 |
 | AI/ML 기능 (해당 시) | 디지털의료제품법 | FDA PCCP (2024-12-03 Final) | EU AI Act (Reg. 2024/1689): AI 의료기기=고위험, MDR 적합성평가에 통합, 고위험 의무 2027-08-02 적용 | PCCP(FDA) ↔ AI Act Art.43(4) 사전확정 변경(재적합성평가 불요) 유사 — 작성 필요 여부 판단 |
 | 불만 처리 | MFDS 보고 | MDR 30일 | Vigilance | SW 버그로 인한 임상 영향 → Serious Incident 판단 기준 문서화 |
 
