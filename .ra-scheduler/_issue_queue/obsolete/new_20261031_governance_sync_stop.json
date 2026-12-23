@@ -1,0 +1,8 @@
+{
+ "title": "[governance] auto-sync 18일 연속 STOP (2026-10-14~10-31) — 원격 반영 정지",
+ "body": "## 사실\n- `.ra-scheduler/sync_auto.log` 말미가 **2026-10-14부터 2026-10-31까지 매일** 동일 행으로 종료:\n  `STOP: origin/main is not ancestor of HEAD - manual check needed`\n- 원격 `origin/main` = **19d04e2** (2026-10-23) — 타 경로(Claude Code)로 직접 푸시된 것으로 `복구_2026-10-28.md`에 기재\n- 이 PC `.git` HEAD = **5ac05c6** (2026-10-12) → **behind**. `sync_auto.bat`의 ancestor 가드가 정상 작동해 멈춘 것이며 가드 결함은 아니다.\n- `sync_recover.bat`는 2026-10-28에 생성되었으나 **실행 흔적 없음**(`sync_recover.log` 부재).\n- 결과: weekly#24(2026-10-31) 포함 모든 회차 산출물이 **원격 미반영 누적**. `commit_failed: true`.\n- 부수 결측: 주간 회차 **10-19·10-26 미수행**(10-19 발화 SUCCEEDED 기록만·STATE 흔적 없음 / 10-26 클라우드 `USAGE_LIMIT_REACHED` / 데스크톱 작업 10-26 발화 기록 없음).\n\n## 필요 조치 (PC에서 1회)\n`복구_2026-10-28.md` §2 절차를 그대로 실행한다. SOP §4-0에 따라 2회 연속 실패는 지시자 보고 대상이며, 본 건은 18일 연속이다.\n\n## 재발방지 제안 (판단은 지시자)\n- `sync_auto.bat` STOP 분기에서 `sync_recover.bat`를 자동 1회 호출(behind 한정 fast-forward)하거나, STOP 2일 연속 시 알림을 남기는 경로.\n- `register_sync_task.bat` 관리자 권한 1회 재실행 — ONLOGON 작업 미등록 상태 유지(미조치 시 미로그온 구간 10:00 회차 미보전).\n",
+ "labels": [
+  "ra-maint",
+  "governance"
+ ]
+}
